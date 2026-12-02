@@ -155,12 +155,5 @@ thunderstore:
       excludeCategories:
         - "tools"
         - "ai-generated"
-    ai-gen-modpacks:
-      name: "AI Generated Modpacks"
-      requireCategories:
-        - "modpacks"
-        - "ai-generated"
-      excludeCategories:
-        - "tools"
   wikiUrl: "https://inscryptionmodding.wiki.gg/"
   discordUrl: "https://discord.gg/8EZFmm5xB6"
