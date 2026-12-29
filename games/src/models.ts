@@ -88,7 +88,7 @@ export interface ThunderstoreCommunityMeta {
 // Code from Chaosyr/The Stoat Lord/Thincreator3483/SaxbyMod
 export interface FilterCategoryAndMode {
   category: string;
-  "concatenation-mode": boolean;
+  "concatenationMode": boolean;
 }
 
 export interface ThunderstoreCommunityDefinition {
