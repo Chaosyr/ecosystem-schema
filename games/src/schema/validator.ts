@@ -27,7 +27,7 @@ const communityMetaSchema = z.strictObject({
 // Code from Chaosyr/The Stoat Lord/Thincreator3483/SaxbyMod
 const filterCategoryAndModeSchema = z.strictObject({
   category: z.string(),
-  "concatenation-mode": z.boolean(),
+  "concatenationMode": z.boolean(),
 });
 
 const communitySchema = z.strictObject({
